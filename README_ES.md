@@ -1,10 +1,17 @@
 # Super Hero Generation — Traducción al inglés y español
 
-Traducción no oficial y gratuita de **Super Hero Generation: Special Sound Edition** para **PS Vita**, presentada por **Gyasuke & Wakabayashy Workshop**.
+**IMPORTANTE: usa únicamente el juego base japonés Special Sound Edition, sin actualizaciones oficiales instaladas. Ambos archivos requeridos deben proceder de la carpeta descifrada del juego base, no de la carpeta de actualización.**
+
+[English](README.md)
+
+Traducción no oficial y gratuita de **Super Hero Generation: Special Sound Edition** para **PS Vita**, presentada por **Gyasuke**.
+
+**Proyecto asistido por IA:** Este proyecto utiliza inteligencia artificial (IA) en la traducción, la revisión editorial y terminológica, la modificación del juego y el desarrollo de herramientas. Se informa del uso de IA por transparencia. La traducción continúa en revisión, y las pruebas y comentarios de la comunidad ayudan a identificar y corregir errores.
 
 Se distribuye mediante un **parcheador HTML sin conexión**. No incluye el juego: necesitas tus propios archivos originales de la edición japonesa compatible.
 
-**Versión:** 0.7.1 V063  
+**Versión:** 0.7.1 (V063)  
+**Lanzamiento:** beta pública  
 **Edición compatible:** Special Sound Edition japonesa — **PCSG00440**  
 **Idiomas de la traducción:** inglés y español latinoamericano  
 **Idiomas de la interfaz del parcheador:** español e inglés, independientes del idioma elegido para el juego.
@@ -24,7 +31,7 @@ Se distribuye mediante un **parcheador HTML sin conexión**. No incluye el juego
 **La traducción sigue en revisión.** Completar la historia extraída y las biografías no significa que todas las interfaces, imágenes o variantes hayan recibido una comprobación final.
 
 
-V063 completa los rótulos gráficos de reclutamiento, objetos y adquisición de ataques y habilidades en ambos idiomas. La advertencia de inicio utiliza las imágenes de la Workshop en el idioma seleccionado para el juego. Incluye los arreglos anteriores, los títulos de capítulo, los 61 retos y los nombres de ataques unificados. Los cambios nuevos requieren confirmación visual en una PS Vita real.
+V063 completa los rótulos gráficos de reclutamiento, objetos y adquisición de ataques y habilidades en ambos idiomas. La advertencia de inicio utiliza imágenes en el idioma seleccionado para el juego. Incluye los arreglos anteriores, los títulos de capítulo, los 61 retos y los nombres de ataques unificados. Los cambios nuevos requieren confirmación visual en una PS Vita real.
 
 ## Instalación
 
@@ -50,7 +57,7 @@ El parcheador está preparado para **Special Sound Edition japonesa, PCSG00440**
 
 Las comprobaciones de archivos y del parcheador no sustituyen una revisión completa dentro del juego. Las últimas biografías y otros cambios todavía necesitan comprobación visual exhaustiva en consola. No se afirma que todas las rutas, escenas opcionales o combinaciones de combate hayan sido probadas.
 
-## Limitaciones e informes de errores
+## Limitaciones conocidas y reportes de errores
 
 - Algunas interfaces todavía pueden mostrar texto en inglés o japonés, especialmente en la versión española.
 - Pueden quedar errores de traducción, términos inconsistentes, texto cortado o elementos desalineados.
@@ -58,11 +65,13 @@ Las comprobaciones de archivos y del parcheador no sustituyen una revisión comp
 
 Para informar de un problema, incluye la versión del parche, el idioma elegido, la misión o pantalla afectada y los pasos para reproducirlo. Una captura o un video corto ayuda a identificar el fallo. Respalda tu partida antes de intentar reproducir un error.
 
-**No adjuntes archivos del juego a los informes.**
+**No adjuntes archivos del juego ni de BIOS a los reportes.**
 
 ## Créditos
 
-**Proyecto y presentación:** Gyasuke & Wakabayashy Workshop.
+**Presentación y coordinación del proyecto:** Gyasuke.
+
+Gracias a quienes han probado el parche en consola y enviado capturas, correcciones e informes. Su ayuda es fundamental para mejorar la traducción y detectar problemas visuales y de funcionamiento.
 
 ## Distribución
 
