@@ -1,10 +1,17 @@
 # Super Hero Generation — English & Spanish Fan Translation
 
-An unofficial, free English and Latin American Spanish fan translation of **Super Hero Generation: Special Sound Edition** for **PS Vita**, presented by **Gyasuke & Wakabayashy Workshop**.
+**IMPORTANT: Use only the original Japanese Special Sound Edition base game, without official game updates installed. Both required files must come from the decrypted base-game folder, not the update folder.**
+
+[Español](README_ES.md)
+
+An unofficial, free English and Latin American Spanish fan translation of **Super Hero Generation: Special Sound Edition** for **PS Vita**, presented by **Gyasuke**.
+
+**AI-assisted project:** This project makes use of artificial intelligence (AI) in translation, editorial and terminology review, ROM hacking, and tool development. The use of AI is disclosed for transparency. The translation remains under review, and community testing and feedback help identify and correct errors.
 
 The translation is distributed through an **offline HTML patcher**. The game is not included: you must provide your own original files from the supported Japanese edition.
 
-**Build:** 0.7.1 V063  
+**Version:** 0.7.1 (V063)  
+**Release:** Public beta  
 **Supported edition:** Japanese Special Sound Edition — **PCSG00440**  
 **Translation languages:** English and Latin American Spanish  
 **Patcher interface languages:** English and Spanish, independent of the selected game language.
@@ -24,7 +31,7 @@ The translation is distributed through an **offline HTML patcher**. The game is 
 **The translation remains under review.** Completing the extracted story and biographies does not mean every interface, image, or variation has received final verification.
 
 
-V063 completes recruitment, item-name, and special-move/skill acquisition graphics in both languages. The startup notice uses the Workshop artwork matching the selected game language. It includes previous fixes, chapter titles, all61 hero quests, and consistent attack names. The new changes still require visual confirmation on a real PS Vita.
+V063 completes recruitment, item-name, and special-move/skill acquisition graphics in both languages. The startup notice uses artwork matching the selected game language. It includes previous fixes, chapter titles, all61 hero quests, and consistent attack names. The new changes still require visual confirmation on a real PS Vita.
 
 ## Installation
 
@@ -58,11 +65,13 @@ File checks and patcher validation do not replace a complete in-game review. The
 
 When reporting a problem, include the patch build, selected language, affected mission or screen, and steps to reproduce it. A screenshot or short video helps identify the issue. Back up your save before attempting to reproduce a bug.
 
-**Do not include game files in bug reports.**
+**Do not include game files or BIOS files in bug reports.**
 
 ## Credits
 
-**Project and presentation:** Gyasuke & Wakabayashy Workshop.
+**Project presentation and coordination:** Gyasuke.
+
+Thank you to everyone who has tested the patch on hardware and provided screenshots, corrections, and detailed reports. Your help is essential to improving the translation and finding visual and gameplay issues.
 
 ## Distribution
 
