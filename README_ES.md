@@ -10,6 +10,8 @@ Traducción no oficial y gratuita de **Super Hero Generation: Special Sound Edit
 
 Se distribuye mediante un **parcheador HTML sin conexión**. No incluye el juego: necesitas tus propios archivos originales de la edición japonesa compatible.
 
+**IMPORTANTE — Compatibilidad del navegador:** El parcheador HTML puede no funcionar correctamente en algunos navegadores, como **Brave**. Para evitar problemas durante la aplicación del parche, se recomienda expresamente usar la versión más reciente de **Microsoft Edge o Google Chrome**.
+
 **Versión:** 0.7.1 (V063)  
 **Lanzamiento:** beta pública  
 **Edición compatible:** Special Sound Edition japonesa — **PCSG00440**  
