@@ -10,6 +10,8 @@ An unofficial, free English and Latin American Spanish fan translation of **Supe
 
 The translation is distributed through an **offline HTML patcher**. The game is not included: you must provide your own original files from the supported Japanese edition.
 
+**IMPORTANT — Browser compatibility:** The HTML patcher may not work correctly in some browsers, such as **Brave**. To avoid patching issues, the latest version of **Microsoft Edge or Google Chrome** is strongly recommended.
+
 **Version:** 0.7.1 (V063)  
 **Release:** Public beta  
 **Supported edition:** Japanese Special Sound Edition — **PCSG00440**  
