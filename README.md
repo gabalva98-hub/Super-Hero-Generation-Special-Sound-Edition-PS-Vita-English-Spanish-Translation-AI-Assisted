@@ -1,5 +1,7 @@
 # Super Hero Generation — English & Spanish Fan Translation
 
+[Release 0.7.1](https://github.com/gabalva98-hub/Super-Hero-Generation-Special-Sound-Edition-PS-Vita-English-Spanish-Translation-AI-Assisted/releases/tag/0.7.1) · [All project updates](https://github.com/gabalva98-hub/My-projects-status)
+
 **IMPORTANT: Use only the original Japanese Special Sound Edition base game, without official game updates installed. Both required files must come from the decrypted base-game folder, not the update folder.**
 
 [Español](README_ES.md)
